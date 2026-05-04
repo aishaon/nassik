@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-en="Testimonials - Nassik" data-bn="গ্রাহকদের মতামত - নাসিক">Testimonials - Nassik</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-gray-50">
+    <!-- Top Bar -->
+    <div class="bg-slate-900 text-white py-2 px-4">
+        <div class="max-w-7xl mx-auto flex justify-between items-center text-sm">
+            <div class="flex flex-wrap gap-3 md:gap-6">
+                <span class="flex items-center gap-2"><i class="fas fa-phone"></i> +880 1700-000000</span>
+                <span class="hidden sm:flex items-center gap-2"><i class="fas fa-envelope"></i> info@nassik.com</span>
+                <span class="hidden md:flex items-center gap-2"><i class="fas fa-map-marker-alt"></i> Rangpur Industrial Zone, Bangladesh</span>
+            </div>
+            <div class="flex items-center gap-3">
+                <div class="flex items-center gap-2 bg-amber-500/20 px-3 py-1 rounded">
+                    <i class="fas fa-award text-amber-400"></i>
+                    <span class="text-amber-400 text-xs font-medium">ISO 9001:2015</span>
+                </div>
+                <button id="langToggle" class="bg-white/20 px-3 py-1 rounded font-medium hover:bg-white/30 transition text-sm">বাংলা</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navbar -->
+    <nav id="navbar" class="bg-white shadow-lg sticky top-0 z-50 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 py-3 flex justify-between items-center">
+            <a href="index.html" class="flex items-center gap-3">
+                <div class="w-12 h-12 bg-gradient-to-br from-green-600 to-green-800 rounded-lg flex items-center justify-center">
+                    <span class="text-2xl font-bold text-white">N</span>
+                </div>
+                <div>
+                    <h1 class="text-xl font-bold text-slate-800">NASSIK</h1>
+                    <p class="text-xs text-slate-500 font-medium flex items-center gap-1">
+                        <i class="fas fa-cog text-green-500"></i> 
+                        <span data-en="Agro Industries" data-bn="এগ্রো ইন্ডাস্ট্রি">Agro Industries</span>
+                    </p>
+                </div>
+            </a>
+            
+            <div class="hidden lg:flex items-center gap-1">
+                <a href="index.html" class="px-4 py-2 text-slate-600 hover:text-green-600 font-medium rounded hover:bg-green-50 transition">Home</a>
+                <a href="shop.html" class="px-4 py-2 text-slate-600 hover:text-green-600 font-medium rounded hover:bg-green-50 transition">Products</a>
+                <a href="manufacturing.html" class="px-4 py-2 text-slate-600 hover:text-green-600 font-medium rounded hover:bg-green-50 transition">Manufacturing</a>
+                <a href="farmer.html" class="px-4 py-2 text-slate-600 hover:text-green-600 font-medium rounded hover:bg-green-50 transition">Farmers</a>
+                <a href="training.html" class="px-4 py-2 text-slate-600 hover:text-green-600 font-medium rounded hover:bg-green-50 transition">Training</a>
+                <a href="blog.html" class="px-4 py-2 text-slate-600 hover:text-green-600 font-medium rounded hover:bg-green-50 transition">Blog</a>
+                <a href="gallery.html" class="px-4 py-2 text-slate-600 hover:text-green-600 font-medium rounded hover:bg-green-50 transition">Gallery</a>
+                <a href="calculator.html" class="px-4 py-2 text-slate-600 hover:text-green-600 font-medium rounded hover:bg-green-50 transition">Calculator</a>
+                <a href="contact.html" class="px-4 py-2 text-slate-600 hover:text-green-600 font-medium rounded hover:bg-green-50 transition">Contact</a>
+            </div>
+            
+            <div class="flex items-center gap-3">
+                <button id="cartBtn" class="relative p-2 text-slate-700 hover:text-green-600 transition">
+                    <i class="fas fa-shopping-cart text-xl"></i>
+                    <span id="cartCount" class="absolute -top-1 -right-1 bg-green-600 text-white text-xs w-5 h-5 rounded-full flex items-center justify-center">0</span>
+                </button>
+                <button id="mobileMenuBtn" class="lg:hidden p-2 text-slate-700 hover:text-green-600">
+                    <i class="fas fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div id="mobileMenu" class="fixed inset-0 bg-white z-40 hidden">
+        <div class="p-6">
+            <div class="flex justify-between items-center mb-8">
+                <a href="index.html" class="flex items-center gap-2">
+                    <div class="w-10 h-10 bg-green-600 rounded-lg flex items-center justify-center">
+                        <span class="text-xl font-bold text-white">N</span>
+                    </div>
+                    <span class="text-xl font-bold text-slate-800">NASSIK</span>
+                </a>
+                <button id="mobileMenuClose" class="p-2 text-slate-700">
+                    <i class="fas fa-times text-2xl"></i>
+                </button>
+            </div>
+            <div class="flex flex-col gap-2">
+                <a href="index.html" class="text-lg py-3 border-b border-gray-100">Home</a>
+                <a href="shop.html" class="text-lg py-3 border-b border-gray-100">Products</a>
+                <a href="manufacturing.html" class="text-lg py-3 border-b border-gray-100">Manufacturing</a>
+                <a href="farmer.html" class="text-lg py-3 border-b border-gray-100">Farmers</a>
+                <a href="training.html" class="text-lg py-3 border-b border-gray-100">Training</a>
+                <a href="blog.html" class="text-lg py-3 border-b border-gray-100">Blog</a>
+                <a href="gallery.html" class="text-lg py-3 border-b border-gray-100">Gallery</a>
+                <a href="calculator.html" class="text-lg py-3 border-b border-gray-100">Calculator</a>
+                <a href="contact.html" class="text-lg py-3 border-b border-gray-100">Contact</a>
+            </div>
+        </div>
+    </div>
+
+    <section class="hero-gradient text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <h1 class="text-4xl font-bold mb-4" data-en="What Our Farmers Say" data-bn="আমাদের কৃষকরা কী বলেন">What Our Farmers Say</h1>
+            <p class="text-green-100" data-en="Real experiences fromVerified farmers" data-bn="যাচাইকৃত কৃষকদের প্রকৃত অভিজ্ঞতা">Real experiences from verified farmers</p>
+        </div>
+    </section>
+
+    <section class="py-16">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white rounded-xl shadow-md p-6">
+                    <div class="flex text-amber-400 mb-3">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="text-gray-600 mb-4" data-en="Nassik has transformed my farming business. The quality seeds and organic fertilizers have significantly increased my yield. Highly recommended!" data-bn="নাসিক আমার কৃষি ব্��বসায় রূপান্তর এনেছে। মানের বীজ এবং জৈব সার আমার ফলন উল্লেখযোগ্যভাবে বৃদ্ধি করেছে। অত্যন্ত সুপারিশ!">Nassik has transformed my farming business. The quality seeds and organic fertilizers have significantly increased my yield.</p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-12 h-12 bg-green-200 rounded-full flex items-center justify-center">
+                            <span class="text-green-700 font-bold">আ</span>
+                        </div>
+                        <div>
+                            <p class="font-semibold">আব্দুল করিম</p>
+                            <p class="text-sm text-gray-500" data-en="Rice Farmer, Rangpur" data-bn="ধান কৃষক, রংপুর">Rice Farmer, Rangpur</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-xl shadow-md p-6">
+                    <div class="flex text-amber-400 mb-3">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="text-gray-600 mb-4" data-en="The farmer training program was excellent. I learned modern techniques that helped me double my vegetable production." data-bn="কৃষক প্রশিক্ষণ কর্মসূচি চমৎকার ছিল। আমি আধুনিক কৌশল শিখেছি যা আমার সবজি উৎপাদন দ্বিগুণ করতে সাহায্য করেছে।">The farmer training program was excellent. I learned modern techniques that helped me double my vegetable production.</p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-12 h-12 bg-blue-200 rounded-full flex items-center justify-center">
+                            <span class="text-blue-700 font-bold">র</span>
+                        </div>
+                        <div>
+                            <p class="font-semibold">রহিমা বেগম</p>
+                            <p class="text-sm text-gray-500" data-en="Vegetable Farmer, Bogura" data-bn="সবজি কৃষক, বগুড়া">Vegetable Farmer, Bogura</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-xl shadow-md p-6">
+                    <div class="flex text-amber-400 mb-3">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <p class="text-gray-600 mb-4" data-en="Great customer service and fast delivery. The products are always fresh and of high quality." data-bn="দুর্দান্ত গ্রাহক সেবা এবং দ্রুত ডেলিভারি। পণ্য সবসময় তাজা এবং উচ্চ মানের।">Great customer service and fast delivery. The products are always fresh and of high quality.</p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-12 h-12 bg-amber-200 rounded-full flex items-center justify-center">
+                            <span class="text-amber-700 font-bold">ম</span>
+                        </div>
+                        <div>
+                            <p class="font-semibold">মোঃ মজিদ</p>
+                            <p class="text-sm text-gray-500" data-en="Mixed Farmer, Tangail" data-bn="মিশ্র কৃষক, টাঙ্গাইল">Mixed Farmer, Tangail</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-xl shadow-md p-6">
+                    <div class="flex text-amber-400 mb-3">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="text-gray-600 mb-4" data-en="I've been using Nassik seeds for 3 seasons now. The germination rate is excellent and my paddy yield has increased by 30%." data-bn="আমি এখন ৩টি মৌসুম ধরে নাসিকের বীজ ব্যবহার করছি। অঙ্কুরোদ্গার হার চমৎকার এবং আমার ধানের ফলন ৩০% বেড়েছে।">I've been using Nassik seeds for 3 seasons now. The germination rate is excellent and my yield has increased by 30%.</p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-12 h-12 bg-green-200 rounded-full flex items-center justify-center">
+                            <span class="text-green-700 font-bold">হ</span>
+                        </div>
+                        <div>
+                            <p class="font-semibold">হাসান আলী</p>
+                            <p class="text-sm text-gray-500" data-en="Rice Farmer, Dinajpur" data-bn="ধান কৃষক, দিনাজপুর">Rice Farmer, Dinajpur</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-xl shadow-md p-6">
+                    <div class="flex text-amber-400 mb-3">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="text-gray-600 mb-4" data-en="The WhatsApp support is amazing! They respond quickly and give great advice for my crop issues." data-bn="হোয়াটসঅ্যাপ সাপোর্ট অসাধারণ! তারা দ্রুত উত্তর দেয় এবং আমার ফসলের সমস্যায় দুর্দান্ত পরামর্শ দেয়।">The WhatsApp support is amazing! They respond quickly and give great advice for my crop issues.</p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-12 h-12 bg-purple-200 rounded-full flex items-center justify-center">
+                            <span class="text-purple-700 font-bold">ক</span>
+                        </div>
+                        <div>
+                            <p class="font-semibold">করিমা খাতুন</p>
+                            <p class="text-sm text-gray-500" data-en="Fruit Farmer, Rajshahi" data-bn="ফল কৃষক, রাজশাহী">Fruit Farmer, Rajshahi</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-xl shadow-md p-6">
+                    <div class="flex text-amber-400 mb-3">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="text-gray-600 mb-4" data-en="As a new farmer, the training videos helped me understand modern agriculture. Highly recommend for beginners!" data-bn="নতুন কৃষক হিসাবে, প্রশিক্ষণ ভিডিওগুলো আমাকে আধুনিক কৃষি বুঝতে সাহায্য করেছে। বিগিনারদের জন্য অত্যন্ত সুপারিশ!">As a new farmer, the training videos helped me understand modern agriculture.</p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-12 h-12 bg-red-200 rounded-full flex items-center justify-center">
+                            <span class="text-red-700 font-bold">স</span>
+                        </div>
+                        <div>
+                            <p class="font-semibold">সুমন মিয়া</p>
+                            <p class="text-sm text-gray-500" data-en="New Farmer, Jessore" data-bn="নতুন কৃষক, যশোর">New Farmer, Jessore</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 bg-green-50">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <h2 class="text-2xl font-bold text-gray-800 mb-4" data-en="Share Your Experience" data-bn="আপনার অভিজ্ঞতা শেয়ার করুন">Share Your Experience</h2>
+            <p class="text-gray-600 mb-6" data-en="Have you used Nassik products? Share your story with other farmers." data-bn="আপনি কি নাসিকের পণ্য ব্যবহার করেছেন? অন্যান্য কৃষকদের সাথে আপনার গল্প শেয়ার করুন।">Have you used Nassik products? Share your story with other farmers.</p>
+            <button class="bg-green-600 text-white px-8 py-3 rounded-lg font-medium hover:bg-green-700" data-en="Submit Testimonial" data-bn="মতামত জমা দিন">Submit Testimonial</button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-white py-16">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
+                <div>
+                    <div class="flex items-center gap-2 mb-4">
+                        <div class="w-10 h-10 bg-green-600 rounded-lg flex items-center justify-center">
+                            <span class="text-xl font-bold text-white">N</span>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold">NASSIK</h3>
+                            <p class="text-xs text-slate-400">Agro Industries</p>
+                        </div>
+                    </div>
+                    <p class="text-slate-400 text-sm mb-4" data-en="Leading agro product manufacturer in Bangladesh since 2021. Committed to quality and innovation." data-bn="২০২১ সাল থেকে বাংলাদেশের অগ্রণী কৃষি পণ্য প্রস্তুতকারক। মান এবং উদ্ভাবনের প্রতি অঙ্গীকারবদ্ধ।">Leading agro product manufacturer in Bangladesh since 2021.</p>
+                    <div class="flex gap-4">
+                        <a href="#" class="text-slate-400 hover:text-white transition"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="text-slate-400 hover:text-white transition"><i class="fab fa-youtube"></i></a>
+                        <a href="#" class="text-slate-400 hover:text-white transition"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 class="font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2 text-slate-400">
+                        <li><a href="shop.html" class="hover:text-white transition">Products</a></li>
+                        <li><a href="manufacturing.html" class="hover:text-white transition">Manufacturing</a></li>
+                        <li><a href="farmer.html" class="hover:text-white transition">Farmers</a></li>
+                        <li><a href="training.html" class="hover:text-white transition">Training</a></li>
+                        <li><a href="blog.html" class="hover:text-white transition">Blog</a></li>
+                        <li><a href="faq.html" class="hover:text-white transition">FAQ</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-semibold mb-4">Products</h4>
+                    <ul class="space-y-2 text-slate-400">
+                        <li><a href="shop.html" class="hover:text-white transition">Seeds</a></li>
+                        <li><a href="shop.html" class="hover:text-white transition">Fertilizers</a></li>
+                        <li><a href="shop.html" class="hover:text-white transition">Pesticides</a></li>
+                        <li><a href="shop.html" class="hover:text-white transition">Equipment</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-semibold mb-4">Contact</h4>
+                    <ul class="space-y-3 text-slate-400">
+                        <li class="flex items-start gap-2">
+                            <i class="fas fa-map-marker-alt mt-1"></i> 
+                            <span>Rangpur Industrial Zone, Bangladesh</span>
+                        </li>
+                        <li class="flex items-center gap-2"><i class="fas fa-phone"></i> +880 1700-000000</li>
+                        <li class="flex items-center gap-2"><i class="fas fa-envelope"></i> info@nassik.com</li>
+                        <li class="flex items-center gap-2"><i class="fab fa-whatsapp"></i> +880 1700-000000</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-slate-800 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-slate-400 text-sm">© 2026 Nassik Agro Industries. All rights reserved.</p>
+                <div class="flex gap-4 mt-4 md:mt-0">
+                    <a href="sitemap.html" class="text-slate-400 hover:text-white text-sm">Sitemap</a>
+                    <a href="#" class="text-slate-400 hover:text-white text-sm">Privacy Policy</a>
+                    <a href="#" class="text-slate-400 hover:text-white text-sm">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Sidebar -->
+    <div id="cartSidebar" class="fixed right-0 top-0 h-full w-80 bg-white shadow-2xl z-50 transform translate-x-full transition-transform duration-300">
+        <div class="p-4 h-full flex flex-col">
+            <div class="flex justify-between items-center mb-4">
+                <h3 class="text-lg font-bold">Shopping Cart</h3>
+                <button id="cartClose" class="p-2 hover:text-green-600"><i class="fas fa-times"></i></button>
+            </div>
+            <div id="cartItems" class="flex-1 overflow-y-auto">
+                <p class="text-gray-500 text-center py-8">Your cart is empty</p>
+            </div>
+            <div class="border-t pt-4">
+                <div class="flex justify-between mb-4">
+                    <span class="font-medium">Total:</span>
+                    <span class="font-bold text-green-600">৳0</span>
+                </div>
+                <button class="w-full bg-green-600 text-white py-3 rounded-lg font-medium hover:bg-green-700 transition">Checkout</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

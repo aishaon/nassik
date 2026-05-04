@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-en="FAQ - Nassik" data-bn="প্রশ্নোত্তর - নাসিক">FAQ - Nassik</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-gray-50">
+    <!-- Top Bar -->
+    <div class="bg-slate-900 text-white py-2 px-4">
+        <div class="max-w-7xl mx-auto flex justify-between items-center text-sm">
+            <div class="flex flex-wrap gap-3 md:gap-6">
+                <span class="flex items-center gap-2"><i class="fas fa-phone"></i> +880 1700-000000</span>
+                <span class="hidden sm:flex items-center gap-2"><i class="fas fa-envelope"></i> info@nassik.com</span>
+                <span class="hidden md:flex items-center gap-2"><i class="fas fa-map-marker-alt"></i> Rangpur Industrial Zone, Bangladesh</span>
+            </div>
+            <div class="flex items-center gap-3">
+                <div class="flex items-center gap-2 bg-amber-500/20 px-3 py-1 rounded">
+                    <i class="fas fa-award text-amber-400"></i>
+                    <span class="text-amber-400 text-xs font-medium">ISO 9001:2015</span>
+                </div>
+                <button id="langToggle" class="bg-white/20 px-3 py-1 rounded font-medium hover:bg-white/30 transition text-sm">বাংলা</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navbar -->
+    <nav id="navbar" class="bg-white shadow-lg sticky top-0 z-50 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 py-3 flex justify-between items-center">
+            <a href="index.html" class="flex items-center gap-3">
+                <div class="w-12 h-12 bg-gradient-to-br from-green-600 to-green-800 rounded-lg flex items-center justify-center">
+                    <span class="text-2xl font-bold text-white">N</span>
+                </div>
+                <div>
+                    <h1 class="text-xl font-bold text-slate-800">NASSIK</h1>
+                    <p class="text-xs text-slate-500 font-medium flex items-center gap-1">
+                        <i class="fas fa-cog text-green-500"></i> 
+                        <span data-en="Agro Industries" data-bn="এগ্রো ইন্ডাস্ট্রি">Agro Industries</span>
+                    </p>
+                </div>
+            </a>
+            
+            <div class="hidden lg:flex items-center gap-1">
+                <a href="index.html" class="px-4 py-2 text-slate-600 hover:text-green-600 font-medium rounded hover:bg-green-50 transition">Home</a>
+                <a href="shop.html" class="px-4 py-2 text-slate-600 hover:text-green-600 font-medium rounded hover:bg-green-50 transition">Products</a>
+                <a href="manufacturing.html" class="px-4 py-2 text-slate-600 hover:text-green-600 font-medium rounded hover:bg-green-50 transition">Manufacturing</a>
+                <a href="farmer.html" class="px-4 py-2 text-slate-600 hover:text-green-600 font-medium rounded hover:bg-green-50 transition">Farmers</a>
+                <a href="training.html" class="px-4 py-2 text-slate-600 hover:text-green-600 font-medium rounded hover:bg-green-50 transition">Training</a>
+                <a href="blog.html" class="px-4 py-2 text-slate-600 hover:text-green-600 font-medium rounded hover:bg-green-50 transition">Blog</a>
+                <a href="gallery.html" class="px-4 py-2 text-slate-600 hover:text-green-600 font-medium rounded hover:bg-green-50 transition">Gallery</a>
+                <a href="calculator.html" class="px-4 py-2 text-slate-600 hover:text-green-600 font-medium rounded hover:bg-green-50 transition">Calculator</a>
+                <a href="contact.html" class="px-4 py-2 text-slate-600 hover:text-green-600 font-medium rounded hover:bg-green-50 transition">Contact</a>
+            </div>
+            
+            <div class="flex items-center gap-3">
+                <button id="cartBtn" class="relative p-2 text-slate-700 hover:text-green-600 transition">
+                    <i class="fas fa-shopping-cart text-xl"></i>
+                    <span id="cartCount" class="absolute -top-1 -right-1 bg-green-600 text-white text-xs w-5 h-5 rounded-full flex items-center justify-center">0</span>
+                </button>
+                <button id="mobileMenuBtn" class="lg:hidden p-2 text-slate-700 hover:text-green-600">
+                    <i class="fas fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div id="mobileMenu" class="fixed inset-0 bg-white z-40 hidden">
+        <div class="p-6">
+            <div class="flex justify-between items-center mb-8">
+                <a href="index.html" class="flex items-center gap-2">
+                    <div class="w-10 h-10 bg-green-600 rounded-lg flex items-center justify-center">
+                        <span class="text-xl font-bold text-white">N</span>
+                    </div>
+                    <span class="text-xl font-bold text-slate-800">NASSIK</span>
+                </a>
+                <button id="mobileMenuClose" class="p-2 text-slate-700">
+                    <i class="fas fa-times text-2xl"></i>
+                </button>
+            </div>
+            <div class="flex flex-col gap-2">
+                <a href="index.html" class="text-lg py-3 border-b border-gray-100">Home</a>
+                <a href="shop.html" class="text-lg py-3 border-b border-gray-100">Products</a>
+                <a href="manufacturing.html" class="text-lg py-3 border-b border-gray-100">Manufacturing</a>
+                <a href="farmer.html" class="text-lg py-3 border-b border-gray-100">Farmers</a>
+                <a href="training.html" class="text-lg py-3 border-b border-gray-100">Training</a>
+                <a href="blog.html" class="text-lg py-3 border-b border-gray-100">Blog</a>
+                <a href="gallery.html" class="text-lg py-3 border-b border-gray-100">Gallery</a>
+                <a href="calculator.html" class="text-lg py-3 border-b border-gray-100">Calculator</a>
+                <a href="contact.html" class="text-lg py-3 border-b border-gray-100">Contact</a>
+            </div>
+        </div>
+    </div>
+
+    <section class="hero-gradient text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <h1 class="text-4xl font-bold mb-4" data-en="Frequently Asked Questions" data-bn="প্রায়শই জিজ্ঞাসিত প্রশ্ন">Frequently Asked Questions</h1>
+            <p class="text-green-100" data-en="Find answers to common questions" data-bn="সাধারণ প্রশ্নের উত্তর খুঁজুন">Find answers to common questions</p>
+        </div>
+    </section>
+
+    <section class="py-16">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="space-y-4">
+                <div class="bg-white rounded-xl shadow-md p-6">
+                    <button class="faq-toggle flex justify-between items-center w-full text-left">
+                        <h3 class="text-lg font-semibold text-gray-800" data-en="How do I place an order?" data-bn="আমি কীভাবে অর্ডার করব?">How do I place an order?</h3>
+                        <i class="fas fa-chevron-down text-green-600"></i>
+                    </button>
+                    <div class="faq-content mt-4 text-gray-600 hidden">
+                        <p data-en="Simply browse our shop, add products to your cart, and checkout. You can also order via WhatsApp by clicking the WhatsApp button on any product page." data-bn="আমাদের দোকান ব্রাউজ করুন, পণ��য কার্টে যোগ করুন এবং চেকআউট করুন। আপনি যেকোনো পণ্য পেজে হোয়াটসঅ্যাপ বাটনে ক্লিক করে হোয়াটসঅ্যাপের মাধ্যমেও অর্ডার করতে পারেন।">Simply browse our shop, add products to your cart, and checkout. You can also order via WhatsApp.</p>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-xl shadow-md p-6">
+                    <button class="faq-toggle flex justify-between items-center w-full text-left">
+                        <h3 class="text-lg font-semibold text-gray-800" data-en="What is the delivery time?" data-bn="ডেলিভারির সময় কত?">What is the delivery time?</h3>
+                        <i class="fas fa-chevron-down text-green-600"></i>
+                    </button>
+                    <div class="faq-content mt-4 text-gray-600 hidden">
+                        <p data-en="We deliver within 3-5 business days inside Bangladesh. Remote areas may take 7-10 days." data-bn="আমরা বাংলাদেশের ভেতরে ৩-৫ কার্যদিবসের মধ্যে ডেলিভারি দিই। দূরবর্তী এলাকায় ৭-১০ দিন সময় লাগতে পারে।">We deliver within 3-5 business days inside Bangladesh. Remote areas may take 7-10 days.</p>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-xl shadow-md p-6">
+                    <button class="faq-toggle flex justify-between items-center w-full text-left">
+                        <h3 class="text-lg font-semibold text-gray-800" data-en="Do you offer cash on delivery?" data-bn="আপনি ক্যাশ অন ডেলিভারি অফার করেন?">Do you offer cash on delivery?</h3>
+                        <i class="fas fa-chevron-down text-green-600"></i>
+                    </button>
+                    <div class="faq-content mt-4 text-gray-600 hidden">
+                        <p data-en="Yes! We offer cash on delivery (COD) across Bangladesh. You pay when you receive your products." data-bn="হ্যাঁ! আমরা বাংলাদেশ জুড়ে ক্যাশ অন ডেলিভারি (COD) অফার করি। আপনি পণ্য পাওয়ার সময় টাকা দেবেন।">Yes! We offer cash on delivery across Bangladesh.</p>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-xl shadow-md p-6">
+                    <button class="faq-toggle flex justify-between items-center w-full text-left">
+                        <h3 class="text-lg font-semibold text-gray-800" data-en="How can I become a registered farmer?" data-bn="আমি কীভাবে নিবন্ধিত কৃষক হতে পারব?">How can I become a registered farmer?</h3>
+                        <i class="fas fa-chevron-down text-green-600"></i>
+                    </button>
+                    <div class="faq-content mt-4 text-gray-600 hidden">
+                        <p data-en="Visit our Farmer Portal page, fill out the registration form with your NID and farm details. Our team will verify and activate your account within 24-48 hours." data-bn="আমাদের কৃষক পোর্টাল পেজে যান, আপনার এনআইডি এবং খামারের বিবরণ সহ রেজিস্ট্রেশন ফর্ম পূরণ করুন। আমাদের টিম ২৪-৪৮ ঘণ্টার মধ্যে আপনার অ্যাকাউন্ট যাচাই ��� স���্রিয় করবে।">Visit our Farmer Portal page and fill out the registration form.</p>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-xl shadow-md p-6">
+                    <button class="faq-toggle flex justify-between items-center w-full text-left">
+                        <h3 class="text-lg font-semibold text-gray-800" data-en="Are the seeds guaranteed?" data-bn="বীজগুলো কি গ্যারান্টেড?">Are the seeds guaranteed?</h3>
+                        <i class="fas fa-chevron-down text-green-600"></i>
+                    </button>
+                    <div class="faq-content mt-4 text-gray-600 hidden">
+                        <p data-en="Yes! All our seeds come with a germination guarantee. If seeds don't germinate properly, we offer free replacement." data-bn="হ্যাঁ! আমাদের সব বীজ অঙ্কুরোদ্গার গ্যারান্টিসহ আসে। যদি বীজ সঠিকভাবে না অঙ্কুরোদ্গার করে, আমরা বিনামূল্যে প্রতিস্থাপন দিই।">Yes! All our seeds come with a germination guarantee.</p>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-xl shadow-md p-6">
+                    <button class="faq-toggle flex justify-between items-center w-full text-left">
+                        <h3 class="text-lg font-semibold text-gray-800" data-en="Do you offer farmer training?" data-bn="আপনি কৃষক প্রশিক্ষণ দেন?">Do you offer farmer training?</h3>
+                        <i class="fas fa-chevron-down text-green-600"></i>
+                    </button>
+                    <div class="faq-content mt-4 text-gray-600 hidden">
+                        <p data-en="Yes! We offer free video courses and workshops. Visit our Training page to enroll." data-bn="হ্যাঁ! আমরা বিনামূল্যে ভিডিও কোর্স এবং কর্মশালা দিই। এনরোল করতে আমাদের প্রশিক্ষণ পেজে যান।">Yes! We offer free video courses and workshops.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-white py-16">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
+                <div>
+                    <div class="flex items-center gap-2 mb-4">
+                        <div class="w-10 h-10 bg-green-600 rounded-lg flex items-center justify-center">
+                            <span class="text-xl font-bold text-white">N</span>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold">NASSIK</h3>
+                            <p class="text-xs text-slate-400">Agro Industries</p>
+                        </div>
+                    </div>
+                    <p class="text-slate-400 text-sm mb-4" data-en="Leading agro product manufacturer in Bangladesh since 2021. Committed to quality and innovation." data-bn="২০২১ সাল থেকে বাংলাদেশের অগ্রণী কৃষি পণ্য প্রস্তুতকারক। মান এবং উদ্ভাবনের প্রতি অঙ্গীকারবদ্ধ।">Leading agro product manufacturer in Bangladesh since 2021. Committed to quality and innovation.</p>
+                    <div class="flex gap-4">
+                        <a href="#" class="text-slate-400 hover:text-white transition"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="text-slate-400 hover:text-white transition"><i class="fab fa-youtube"></i></a>
+                        <a href="#" class="text-slate-400 hover:text-white transition"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 class="font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2 text-slate-400">
+                        <li><a href="shop.html" class="hover:text-white transition">Products</a></li>
+                        <li><a href="manufacturing.html" class="hover:text-white transition">Manufacturing</a></li>
+                        <li><a href="farmer.html" class="hover:text-white transition">Farmers</a></li>
+                        <li><a href="training.html" class="hover:text-white transition">Training</a></li>
+                        <li><a href="blog.html" class="hover:text-white transition">Blog</a></li>
+                        <li><a href="faq.html" class="hover:text-white transition text-green-400">FAQ</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-semibold mb-4">Products</h4>
+                    <ul class="space-y-2 text-slate-400">
+                        <li><a href="shop.html" class="hover:text-white transition">Seeds</a></li>
+                        <li><a href="shop.html" class="hover:text-white transition">Fertilizers</a></li>
+                        <li><a href="shop.html" class="hover:text-white transition">Pesticides</a></li>
+                        <li><a href="shop.html" class="hover:text-white transition">Equipment</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-semibold mb-4">Contact</h4>
+                    <ul class="space-y-3 text-slate-400">
+                        <li class="flex items-start gap-2">
+                            <i class="fas fa-map-marker-alt mt-1"></i> 
+                            <span>Rangpur Industrial Zone, Bangladesh</span>
+                        </li>
+                        <li class="flex items-center gap-2"><i class="fas fa-phone"></i> +880 1700-000000</li>
+                        <li class="flex items-center gap-2"><i class="fas fa-envelope"></i> info@nassik.com</li>
+                        <li class="flex items-center gap-2"><i class="fab fa-whatsapp"></i> +880 1700-000000</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-slate-800 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-slate-400 text-sm">© 2026 Nassik Agro Industries. All rights reserved.</p>
+                <div class="flex gap-4 mt-4 md:mt-0">
+                    <a href="sitemap.html" class="text-slate-400 hover:text-white text-sm">Sitemap</a>
+                    <a href="#" class="text-slate-400 hover:text-white text-sm">Privacy Policy</a>
+                    <a href="#" class="text-slate-400 hover:text-white text-sm">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Sidebar -->
+    <div id="cartSidebar" class="fixed right-0 top-0 h-full w-80 bg-white shadow-2xl z-50 transform translate-x-full transition-transform duration-300">
+        <div class="p-4 h-full flex flex-col">
+            <div class="flex justify-between items-center mb-4">
+                <h3 class="text-lg font-bold">Shopping Cart</h3>
+                <button id="cartClose" class="p-2 hover:text-green-600"><i class="fas fa-times"></i></button>
+            </div>
+            <div id="cartItems" class="flex-1 overflow-y-auto">
+                <p class="text-gray-500 text-center py-8">Your cart is empty</p>
+            </div>
+            <div class="border-t pt-4">
+                <div class="flex justify-between mb-4">
+                    <span class="font-medium">Total:</span>
+                    <span class="font-bold text-green-600">৳0</span>
+                </div>
+                <button class="w-full bg-green-600 text-white py-3 rounded-lg font-medium hover:bg-green-700 transition">Checkout</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="assets/js/main.js"></script>
+    <script>
+        document.querySelectorAll('.faq-toggle').forEach(btn => {
+            btn.addEventListener('click', function() {
+                const content = this.nextElementSibling;
+                const icon = this.querySelector('.fa-chevron-down');
+                content.classList.toggle('hidden');
+                icon.classList.toggle('rotate-180');
+            });
+        });
+    </script>
+</body>
+</html>
